@@ -1,6 +1,6 @@
 ## About
 
-I work at the intersection of **threat intelligence**, **network security**, and **internet-scale reconnaissance**. Most of my research time goes into fingerprinting exposed services and devices, hunting misconfigurations through OSINT, and understanding how open or unintentionally public systems appear on the wire.
+I work at the intersection of **threat intelligence**, **network security**, and **internet-scale reconnaissance**. Most of my research time goes into fingerprinting exposed services and devices, hunting misconfigurations, and understanding how open or unintentionally public these devices appear.
 
 I build tooling in **Go** for those workflows—scanners, collectors, and small utilities aimed at measurement and research rather than noise.
 
