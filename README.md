@@ -2,7 +2,7 @@
 
 I enjoy *threat intelligence**, **network security**, and **internet-scale reconnaissance**. And various other things :D
 
-Most of my projects will be in ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white). I likey golang!
+Most of my projects will be in golang, love me some golang ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white)
 
 **Current interests**
 
