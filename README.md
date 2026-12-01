@@ -1,15 +1,9 @@
 ## About
 
-I enjoy *threat intelligence**, **network security**, and **internet-scale reconnaissance**. And various other things :D
+Hiya.
+I like to *reverse engineer* things mainly
 
 Most of my projects will be in golang, love me some golang ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white)
-
-**Current interests**
-
-- Device and service fingerprinting (cameras, VMS, OT-adjacent panels, long-tail HTTP stacks)
-- FOFA, banner, and metadata-driven discovery
-- Exposure validation on owned or authorized targets
-- Practical network security and defensive mapping of attack surface
 
 **Representative work**
 
