@@ -1,9 +1,14 @@
-<i>Hiya<i/>.<br>
-I like to **reverse engineer** things mainly.<br>
-IoT is pre cool.<br>
-- 
-**Me likey**<br>
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E)
+Hiya!
+
+I like to **reverse engineer** things mainly.
+
+IoT is pretty cool.
+
+## Me likey
+
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E)
 
 ---
 
