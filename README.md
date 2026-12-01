@@ -2,10 +2,7 @@
 
 Hiya.
 I like to *reverse engineer* things mainly.
-
-**Representative work**
-
-- [FOFA-Queries](https://github.com/alwaysdg/FOFA-Queries) — curated FOFA search queries and notes for security research
+from uk.
 - 
 **Me likey**<br>
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E)
