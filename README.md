@@ -1,8 +1,8 @@
 ## About
 
-I work at the intersection of **threat intelligence**, **network security**, and **internet-scale reconnaissance**. Most of my research time goes into fingerprinting exposed services and devices, hunting misconfigurations, and understanding how open or unintentionally public these devices appear.
+I enjoy *threat intelligence**, **network security**, and **internet-scale reconnaissance**. And various other things :D
 
-I build tooling in **Go** for those workflows—scanners, collectors, and small utilities aimed at measurement and research rather than noise.
+Most of my projects will be in ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white). I likey golang!
 
 **Current interests**
 
