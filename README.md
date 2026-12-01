@@ -7,6 +7,5 @@ May also find me doing something *else* useless
 ---
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=alwaysdg&theme=default&hide_border=true&show_icons=true&count_private=false" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alwaysdg&theme=default&hide_border=true&layout=compact&count_private=false" height="165" alt="Top languages" />
 </p>
